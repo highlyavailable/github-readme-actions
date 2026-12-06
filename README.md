@@ -29,7 +29,7 @@ This README dogfoods the action. The block below is a single `standup` section �
 
 <!--readme-actions:standup:start-->
 > ### Standup · [`highlyavailable`](https://github.com/highlyavailable)
-> _Updated 2026-12-06 05:32 UTC_
+> _Updated 2026-12-06 15:07 UTC_
 >
 > **Last 30 days** 2 opened (↓1) · 2 merged (↑1) · 0 reviewed (=) · velocity `▁▁▁▁▅▁█▁▅▅▁▁` 0.4/wk
 >
