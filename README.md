@@ -29,21 +29,13 @@ This README dogfoods the action. The block below is a single `standup` section �
 
 <!--readme-actions:standup:start-->
 > ### Standup · [`highlyavailable`](https://github.com/highlyavailable)
-> _Updated 2026-12-07 05:55 UTC_
+> _Updated 2026-12-07 18:18 UTC_
 >
 > **Last 30 days** 2 opened (↓1) · 2 merged (=) · 0 reviewed (=) · velocity `▁▁▁▁▅▁█▁▅▅▁▁` 0.4/wk
 >
-> **Inbox** 🟢 0 ready · 🔴 1 failing · 🟠 4 stale · 🟡 0 awaiting reply · 🔵 0 review requests
+> **Inbox** 🟢 1 ready · 🔴 1 failing · 🟠 4 stale · 🟡 0 awaiting reply · 🔵 0 review requests
 >
 > **Aging** 🟢 0 0–3d · 🟡 0 3–7d · 🟠 0 1–2w · 🔴 5 2w+
-
-#### Needs attention (5)
-
-- [ ] 🟠 stale 6w — [opensearch: support the create action in the output](https://github.com/redpanda-data/connect/pull/4598) — [`redpanda-data/connect#4598`](https://github.com/redpanda-data/connect/pull/4598) <!--ack:fp=1d0dkus-->
-- [ ] 🟠 stale 6w — [gcp: migrate Pub/Sub input and output to the pubsub/v2 SDK](https://github.com/redpanda-data/connect/pull/4432) — [`redpanda-data/connect#4432`](https://github.com/redpanda-data/connect/pull/4432) <!--ack:fp=9pklg5-->
-- [ ] 🟠 stale 4w — [[Feat][Helm] Add a router-level Grafana dashboard](https://github.com/vllm-project/production-stack/pull/1186) — [`vllm-project/production-stack#1186`](https://github.com/vllm-project/production-stack/pull/1186) <!--ack:fp=ne65g9-->
-- [ ] 🔴 CI failing — [feat: keep vLLM weights on the GPU across restarts with vllm preload](https://github.com/kaito-project/kaito/pull/2572) — [`kaito-project/kaito#2572`](https://github.com/kaito-project/kaito/pull/2572) <!--ack:fp=gzc3p6-->
-- [ ] 🔴 CI failing — [feat: persist the vLLM compile cache on the node](https://github.com/kaito-project/kaito/pull/2526) — [`kaito-project/kaito#2526`](https://github.com/kaito-project/kaito/pull/2526) <!--ack:fp=1otrgzv-->
 
 #### Open pull requests (5)
 
