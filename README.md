@@ -29,31 +29,33 @@ This README dogfoods the action. The block below is a single `standup` section �
 
 <!--readme-actions:standup:start-->
 > ### Standup · [`highlyavailable`](https://github.com/highlyavailable)
-> _Updated 2026-12-14 12:09 UTC_
+> _Updated 2026-12-15 13:39 UTC_
 >
-> **Last 30 days** 1 opened (↓3) · 1 merged (↓1) · 0 reviewed (=) · velocity `▁▁▁▅▁█▁▅▅▁▁▁` 0.4/wk
+> **Last 30 days** 3 opened (↓1) · 1 merged (↓1) · 0 reviewed (=) · velocity `▁▁▁▅▁█▁▅▅▁▁█` 0.6/wk
 >
-> **Inbox** 🟢 0 ready · 🔴 1 failing · 🟠 4 stale · 🟡 0 awaiting reply · 🔵 0 review requests
+> **Inbox** 🟢 2 ready · 🔴 2 failing · 🟠 5 stale · 🟡 1 awaiting reply · 🔵 0 review requests
 >
-> **Aging** 🟢 0 0–3d · 🟡 0 3–7d · 🟠 0 1–2w · 🔴 5 2w+
+> **Aging** 🟢 2 0–3d · 🟡 0 3–7d · 🟠 0 1–2w · 🔴 5 2w+
+>
+> _Since last update (1d ago): +2 opened, +1 awaiting, +1 failing._
 
 #### Needs attention (5)
 
+- [ ] 🟢 ready to merge — [Update the Apache Airflow durable execution page for `apache-airflow-providers-common-ai` 1.3.0](https://github.com/pydantic/pydantic-ai/pull/18082) — [`pydantic/pydantic-ai#18082`](https://github.com/pydantic/pydantic-ai/pull/18082) <!--ack:fp=quo179-->
+- [ ] 🟢 ready to merge — [gcp: migrate Pub/Sub input and output to the pubsub/v2 SDK](https://github.com/redpanda-data/connect/pull/4432) — [`redpanda-data/connect#4432`](https://github.com/redpanda-data/connect/pull/4432) <!--ack:fp=14kk0s1-->
 - [ ] 🟠 stale 7w — [opensearch: support the create action in the output](https://github.com/redpanda-data/connect/pull/4598) — [`redpanda-data/connect#4598`](https://github.com/redpanda-data/connect/pull/4598) <!--ack:fp=1d0dkus-->
-- [ ] 🟠 stale 7w — [gcp: migrate Pub/Sub input and output to the pubsub/v2 SDK](https://github.com/redpanda-data/connect/pull/4432) — [`redpanda-data/connect#4432`](https://github.com/redpanda-data/connect/pull/4432) <!--ack:fp=9pklg5-->
 - [ ] 🟠 stale 5w — [[Feat][Helm] Add a router-level Grafana dashboard](https://github.com/vllm-project/production-stack/pull/1186) — [`vllm-project/production-stack#1186`](https://github.com/vllm-project/production-stack/pull/1186) <!--ack:fp=ne65g9-->
 - [ ] 🟠 stale 3w — [feat: persist the vLLM compile cache on the node](https://github.com/kaito-project/kaito/pull/2526) — [`kaito-project/kaito#2526`](https://github.com/kaito-project/kaito/pull/2526) <!--ack:fp=14oucp6-->
-- [ ] 🔴 CI failing — [feat: keep vLLM weights on the GPU across restarts with vllm preload](https://github.com/kaito-project/kaito/pull/2572) — [`kaito-project/kaito#2572`](https://github.com/kaito-project/kaito/pull/2572) <!--ack:fp=gzc3p6-->
 
-#### Open pull requests (5)
+#### Open pull requests (7)
 
 | PR | Ref | State | Comments | Updated |
 | --- | --- | --- | --- | --- |
+| [Document durable execution options in the frameworks index](https://github.com/apache/airflow/pull/79006) | [`apache/airflow#79006`](https://github.com/apache/airflow/pull/79006) | 🟡 open | 1 | 13h |
+| [Update the Apache Airflow durable execution page for `apache-airflow-providers-common-ai` 1.3.0](https://github.com/pydantic/pydantic-ai/pull/18082) | [`pydantic/pydantic-ai#18082`](https://github.com/pydantic/pydantic-ai/pull/18082) | 🟡 open | 1 | 16h |
 | [feat: keep vLLM weights on the GPU across restarts with vllm preload](https://github.com/kaito-project/kaito/pull/2572) | [`kaito-project/kaito#2572`](https://github.com/kaito-project/kaito/pull/2572) | 🟡 open | 4 | 2w |
 | [feat: persist the vLLM compile cache on the node](https://github.com/kaito-project/kaito/pull/2526) | [`kaito-project/kaito#2526`](https://github.com/kaito-project/kaito/pull/2526) | 🟡 open | 0 | 3w |
 | [[Feat][Helm] Add a router-level Grafana dashboard](https://github.com/vllm-project/production-stack/pull/1186) | [`vllm-project/production-stack#1186`](https://github.com/vllm-project/production-stack/pull/1186) | 🟡 open | 0 | 5w |
-| [gcp: migrate Pub/Sub input and output to the pubsub/v2 SDK](https://github.com/redpanda-data/connect/pull/4432) | [`redpanda-data/connect#4432`](https://github.com/redpanda-data/connect/pull/4432) | 🟡 open | 7 | 7w |
-| [opensearch: support the create action in the output](https://github.com/redpanda-data/connect/pull/4598) | [`redpanda-data/connect#4598`](https://github.com/redpanda-data/connect/pull/4598) | 🟡 open | 2 | 7w |
 
 #### Recently merged (3)
 
@@ -63,12 +65,17 @@ This README dogfoods the action. The block below is a single `standup` section �
 | [esti: test lakectl fs upload of files over 5GiB](https://github.com/treeverse/lakeFS/pull/10478) | [`treeverse/lakeFS#10478`](https://github.com/treeverse/lakeFS/pull/10478) | 2026-11-07 |
 | [docs: show how to set runtimeClassName with pod templates](https://github.com/kubeflow/spark-operator/pull/3248) | [`kubeflow/spark-operator#3248`](https://github.com/kubeflow/spark-operator/pull/3248) | 2026-10-21 |
 
-#### Recent activity (4)
+#### Awaiting your reply (1)
 
+- [ ] [Update the Apache Airflow durable execution page for `apache-airflow-providers-common-ai` 1.3.0](https://github.com/pydantic/pydantic-ai/pull/18082) — [`pydantic/pydantic-ai#18082`](https://github.com/pydantic/pydantic-ai/pull/18082) — [@macroscopeapp[bot]](https://github.com/macroscopeapp[bot]) 16h<br>&nbsp;&nbsp;_> <!-- MURMUR_IGNORE --> #### Approvability **Verdict:** Approved at `8967a29` Macroscope's review fo…_ <!--ack:fp=3koh6-->
+
+#### Recent activity (7)
+
+- 💬 Commented on PR [#79006 Document durable execution options in the frameworks index](https://github.com/apache/airflow/pull/79006#issuecomment-7718851383) in [`apache/airflow`](https://github.com/apache/airflow) _(13h)_
+- 📤 Opened PR #18082 in [`pydantic/pydantic-ai`](https://github.com/pydantic/pydantic-ai) _(16h)_
+- 📤 Opened PR #79006 in [`apache/airflow`](https://github.com/apache/airflow) _(16h)_
 - 💬 Commented on issue [#2325 Inference cold start: measured breakdown and proposed optimizations](https://github.com/kaito-project/kaito/issues/2325#issuecomment-7268150254) in [`kaito-project/kaito`](https://github.com/kaito-project/kaito) _(2w)_
 - 💬 Commented on PR [#2572 feat: keep vLLM weights on the GPU across restarts with vllm preload](https://github.com/kaito-project/kaito/pull/2572#issuecomment-7268140317) in [`kaito-project/kaito`](https://github.com/kaito-project/kaito) _(2w)_
-- 💬 Commented on PR [#2572 feat: keep vLLM weights on the GPU across restarts with vllm preload](https://github.com/kaito-project/kaito/pull/2572#issuecomment-7090199207) in [`kaito-project/kaito`](https://github.com/kaito-project/kaito) _(3w)_
-- 📤 Opened PR #2572 in [`kaito-project/kaito`](https://github.com/kaito-project/kaito) _(3w)_
 
 ---
 _[View open PRs on GitHub](https://github.com/issues?q=type%3Apr+author%3Ahighlyavailable+is%3Aopen) · [Review requests](https://github.com/issues?q=type%3Apr+review-requested%3Ahighlyavailable+is%3Aopen) · [Customize this dashboard](https://github.com/highlyavailable/github-readme-actions/blob/main/docs/customization.md)_
@@ -101,6 +108,9 @@ Standalone `merged_prs` block — every accepted PR in the window (`merged_windo
 Standalone `activity_feed` block — a longer slice of the public-events timeline than the compact preview in the dashboard above.
 
 <!--readme-actions:activity_feed:start-->
+- 💬 Commented on PR [#79006 Document durable execution options in the frameworks index](https://github.com/apache/airflow/pull/79006#issuecomment-7718851383) in [`apache/airflow`](https://github.com/apache/airflow) _(13h)_
+- 📤 Opened PR #18082 in [`pydantic/pydantic-ai`](https://github.com/pydantic/pydantic-ai) _(16h)_
+- 📤 Opened PR #79006 in [`apache/airflow`](https://github.com/apache/airflow) _(16h)_
 - 💬 Commented on issue [#2325 Inference cold start: measured breakdown and proposed optimizations](https://github.com/kaito-project/kaito/issues/2325#issuecomment-7268150254) in [`kaito-project/kaito`](https://github.com/kaito-project/kaito) _(2w)_
 - 💬 Commented on PR [#2572 feat: keep vLLM weights on the GPU across restarts with vllm preload](https://github.com/kaito-project/kaito/pull/2572#issuecomment-7268140317) in [`kaito-project/kaito`](https://github.com/kaito-project/kaito) _(2w)_
 - 💬 Commented on PR [#2572 feat: keep vLLM weights on the GPU across restarts with vllm preload](https://github.com/kaito-project/kaito/pull/2572#issuecomment-7090199207) in [`kaito-project/kaito`](https://github.com/kaito-project/kaito) _(3w)_
