@@ -29,11 +29,11 @@ This README dogfoods the action. The block below is a single `standup` section �
 
 <!--readme-actions:standup:start-->
 > ### Standup · [`highlyavailable`](https://github.com/highlyavailable)
-> _Updated 2026-12-18 03:44 UTC_
+> _Updated 2026-12-18 11:54 UTC_
 >
-> **Last 30 days** 5 opened (↑2) · 2 merged (=) · 0 reviewed (=) · velocity `▁▁▁▃▁▅▃▁▃▁▁█` 0.8/wk
+> **Last 30 days** 5 opened (↑2) · 2 merged (=) · 0 reviewed (=) · velocity `▁▁▁▃▁▅▃▃▁▁▁█` 0.8/wk
 >
-> **Inbox** 🟢 1 ready · 🔴 1 failing · 🟠 5 stale · 🟡 3 awaiting reply · 🔵 0 review requests
+> **Inbox** 🟢 2 ready · 🔴 1 failing · 🟠 5 stale · 🟡 3 awaiting reply · 🔵 0 review requests
 >
 > **Aging** 🟢 2 0–3d · 🟡 2 3–7d · 🟠 0 1–2w · 🔴 5 2w+
 
@@ -43,7 +43,7 @@ This README dogfoods the action. The block below is a single `standup` section �
 - [ ] 🟢 ready to merge — [gcp: migrate Pub/Sub input and output to the pubsub/v2 SDK](https://github.com/redpanda-data/connect/pull/4432) — [`redpanda-data/connect#4432`](https://github.com/redpanda-data/connect/pull/4432) <!--ack:fp=14kk0s1-->
 - [ ] 🟠 stale 1mo — [opensearch: support the create action in the output](https://github.com/redpanda-data/connect/pull/4598) — [`redpanda-data/connect#4598`](https://github.com/redpanda-data/connect/pull/4598) <!--ack:fp=1d0dkus-->
 - [ ] 🟠 stale 5w — [[Feat][Helm] Add a router-level Grafana dashboard](https://github.com/vllm-project/production-stack/pull/1186) — [`vllm-project/production-stack#1186`](https://github.com/vllm-project/production-stack/pull/1186) <!--ack:fp=ne65g9-->
-- [ ] 🟠 stale 3w — [feat: persist the vLLM compile cache on the node](https://github.com/kaito-project/kaito/pull/2526) — [`kaito-project/kaito#2526`](https://github.com/kaito-project/kaito/pull/2526) <!--ack:fp=14oucp6-->
+- [ ] 🟠 stale 4w — [feat: persist the vLLM compile cache on the node](https://github.com/kaito-project/kaito/pull/2526) — [`kaito-project/kaito#2526`](https://github.com/kaito-project/kaito/pull/2526) <!--ack:fp=14oucp6-->
 
 #### Open pull requests (8)
 
@@ -53,7 +53,7 @@ This README dogfoods the action. The block below is a single `standup` section �
 | [docs(catalog): add apache-airflow to the integrations catalog](https://github.com/strands-agents/harness-sdk/pull/7324) | [`strands-agents/harness-sdk#7324`](https://github.com/strands-agents/harness-sdk/pull/7324) | 🟡 open | 1 | 1d |
 | [Update the Apache Airflow durable execution page for `apache-airflow-providers-common-ai` 1.3.0](https://github.com/pydantic/pydantic-ai/pull/18082) | [`pydantic/pydantic-ai#18082`](https://github.com/pydantic/pydantic-ai/pull/18082) | 🟡 open | 1 | 3d |
 | [feat: keep vLLM weights on the GPU across restarts with vllm preload](https://github.com/kaito-project/kaito/pull/2572) | [`kaito-project/kaito#2572`](https://github.com/kaito-project/kaito/pull/2572) | 🟡 open | 4 | 2w |
-| [feat: persist the vLLM compile cache on the node](https://github.com/kaito-project/kaito/pull/2526) | [`kaito-project/kaito#2526`](https://github.com/kaito-project/kaito/pull/2526) | 🟡 open | 0 | 3w |
+| [feat: persist the vLLM compile cache on the node](https://github.com/kaito-project/kaito/pull/2526) | [`kaito-project/kaito#2526`](https://github.com/kaito-project/kaito/pull/2526) | 🟡 open | 0 | 4w |
 
 #### Recently merged (4)
 
@@ -119,7 +119,7 @@ Standalone `activity_feed` block — a longer slice of the public-events timelin
 - 💬 Commented on issue [#2325 Inference cold start: measured breakdown and proposed optimizations](https://github.com/kaito-project/kaito/issues/2325#issuecomment-7268150254) in [`kaito-project/kaito`](https://github.com/kaito-project/kaito) _(2w)_
 - 💬 Commented on PR [#2572 feat: keep vLLM weights on the GPU across restarts with vllm preload](https://github.com/kaito-project/kaito/pull/2572#issuecomment-7268140317) in [`kaito-project/kaito`](https://github.com/kaito-project/kaito) _(2w)_
 - 💬 Commented on PR [#2572 feat: keep vLLM weights on the GPU across restarts with vllm preload](https://github.com/kaito-project/kaito/pull/2572#issuecomment-7090199207) in [`kaito-project/kaito`](https://github.com/kaito-project/kaito) _(3w)_
-- 📤 Opened PR #2572 in [`kaito-project/kaito`](https://github.com/kaito-project/kaito) _(3w)_
+- 📤 Opened PR #2572 in [`kaito-project/kaito`](https://github.com/kaito-project/kaito) _(4w)_
 <!--readme-actions:activity_feed:end-->
 
 ## Quickstart
