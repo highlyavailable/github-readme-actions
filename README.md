@@ -29,7 +29,7 @@ This README dogfoods the action. The block below is a single `standup` section �
 
 <!--readme-actions:standup:start-->
 > ### Standup · [`highlyavailable`](https://github.com/highlyavailable)
-> _Updated 2026-12-20 11:32 UTC_
+> _Updated 2026-12-20 16:44 UTC_
 >
 > **Last 30 days** 5 opened (↑1) · 2 merged (=) · 0 reviewed (=) · velocity `▁▁▃▁▅▁▃▃▁▁▁█` 0.8/wk
 >
@@ -70,7 +70,7 @@ This README dogfoods the action. The block below is a single `standup` section �
 - [ ] [docs(catalog): add apache-airflow to the integrations catalog](https://github.com/strands-agents/harness-sdk/pull/7324) — [`strands-agents/harness-sdk#7324`](https://github.com/strands-agents/harness-sdk/pull/7324) — [@kaxil](https://github.com/kaxil) 3d<br>&nbsp;&nbsp;_> Confirming as an Apache Airflow PMC member: happy to have Airflow listed here. The description matc…_ <!--ack:fp=1bqgk9w-->
 - [ ] [Update the Apache Airflow durable execution page for `apache-airflow-providers-common-ai` 1.3.0](https://github.com/pydantic/pydantic-ai/pull/18082) — [`pydantic/pydantic-ai#18082`](https://github.com/pydantic/pydantic-ai/pull/18082) — [@macroscopeapp[bot]](https://github.com/macroscopeapp[bot]) 5d<br>&nbsp;&nbsp;_> <!-- MURMUR_IGNORE --> #### Approvability **Verdict:** Approved at `8967a29` Macroscope's review fo…_ <!--ack:fp=3koh6-->
 
-#### Recent activity (10)
+#### Recent activity (9)
 
 - 💬 Commented on PR [#2796 docs(integrations): add Apache Airflow plugin page](https://github.com/google/adk-docs/pull/2796#issuecomment-7793378737) in [`google/adk-docs`](https://github.com/google/adk-docs) _(3d)_
 - 📤 Opened PR #2796 in [`google/adk-docs`](https://github.com/google/adk-docs) _(3d)_
@@ -119,7 +119,6 @@ Standalone `activity_feed` block — a longer slice of the public-events timelin
 - 💬 Commented on issue [#2325 Inference cold start: measured breakdown and proposed optimizations](https://github.com/kaito-project/kaito/issues/2325#issuecomment-7268150254) in [`kaito-project/kaito`](https://github.com/kaito-project/kaito) _(2w)_
 - 💬 Commented on PR [#2572 feat: keep vLLM weights on the GPU across restarts with vllm preload](https://github.com/kaito-project/kaito/pull/2572#issuecomment-7268140317) in [`kaito-project/kaito`](https://github.com/kaito-project/kaito) _(2w)_
 - 💬 Commented on PR [#2572 feat: keep vLLM weights on the GPU across restarts with vllm preload](https://github.com/kaito-project/kaito/pull/2572#issuecomment-7090199207) in [`kaito-project/kaito`](https://github.com/kaito-project/kaito) _(3w)_
-- 📤 Opened PR #2572 in [`kaito-project/kaito`](https://github.com/kaito-project/kaito) _(4w)_
 <!--readme-actions:activity_feed:end-->
 
 ## Quickstart
