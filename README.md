@@ -29,15 +29,13 @@ This README dogfoods the action. The block below is a single `standup` section �
 
 <!--readme-actions:standup:start-->
 > ### Standup · [`highlyavailable`](https://github.com/highlyavailable)
-> _Updated 2026-12-23 22:30 UTC_
+> _Updated 2026-12-24 04:42 UTC_
 >
-> **Last 30 days** 4 opened (=) · 3 merged (↑2) · 0 reviewed (=) · velocity `▁▁▅▁█▅▁▅▁▁██` 0.8/wk
+> **Last 30 days** 4 opened (=) · 3 merged (↑1) · 0 reviewed (=) · velocity `▁▁▃▁▅▃▁▃▁▁█▁` 0.8/wk
 >
 > **Inbox** 🟢 2 ready · 🔴 1 failing · 🟠 5 stale · 🟡 2 awaiting reply · 🔵 0 review requests
 >
-> **Aging** 🟢 0 0–3d · 🟡 2 3–7d · 🟠 2 1–2w · 🔴 5 2w+
->
-> _Since last update (9h ago): +1 merged, +2 awaiting._
+> **Aging** 🟢 0 0–3d · 🟡 0 3–7d · 🟠 4 1–2w · 🔴 5 2w+
 
 #### Needs attention (5)
 
@@ -51,7 +49,7 @@ This README dogfoods the action. The block below is a single `standup` section �
 
 | PR | Ref | State | Comments | Updated |
 | --- | --- | --- | --- | --- |
-| [docs(integrations): add Apache Airflow plugin page](https://github.com/google/adk-docs/pull/2796) | [`google/adk-docs#2796`](https://github.com/google/adk-docs/pull/2796) | 🟡 open | 5 | 6d |
+| [docs(integrations): add Apache Airflow plugin page](https://github.com/google/adk-docs/pull/2796) | [`google/adk-docs#2796`](https://github.com/google/adk-docs/pull/2796) | 🟡 open | 5 | 7d |
 | [Update the Apache Airflow durable execution page for `apache-airflow-providers-common-ai` 1.3.0](https://github.com/pydantic/pydantic-ai/pull/18082) | [`pydantic/pydantic-ai#18082`](https://github.com/pydantic/pydantic-ai/pull/18082) | 🟡 open | 1 | 9d |
 | [feat: keep vLLM weights on the GPU across restarts with vllm preload](https://github.com/kaito-project/kaito/pull/2572) | [`kaito-project/kaito#2572`](https://github.com/kaito-project/kaito/pull/2572) | 🟡 open | 4 | 3w |
 | [feat: persist the vLLM compile cache on the node](https://github.com/kaito-project/kaito/pull/2526) | [`kaito-project/kaito#2526`](https://github.com/kaito-project/kaito/pull/2526) | 🟡 open | 0 | 4w |
@@ -69,16 +67,16 @@ This README dogfoods the action. The block below is a single `standup` section �
 
 #### Awaiting your reply (2)
 
-- [ ] [docs(integrations): add Apache Airflow plugin page](https://github.com/google/adk-docs/pull/2796) — [`google/adk-docs#2796`](https://github.com/google/adk-docs/pull/2796) — [@kaxil](https://github.com/kaxil) 6d<br>&nbsp;&nbsp;_> > @joefernandez I signed the Google CLA after opening this, so the check just needs a rerun. Kaxil…_ <!--ack:fp=12wimqj-->
+- [ ] [docs(integrations): add Apache Airflow plugin page](https://github.com/google/adk-docs/pull/2796) — [`google/adk-docs#2796`](https://github.com/google/adk-docs/pull/2796) — [@kaxil](https://github.com/kaxil) 7d<br>&nbsp;&nbsp;_> > @joefernandez I signed the Google CLA after opening this, so the check just needs a rerun. Kaxil…_ <!--ack:fp=12wimqj-->
 - [ ] [Update the Apache Airflow durable execution page for `apache-airflow-providers-common-ai` 1.3.0](https://github.com/pydantic/pydantic-ai/pull/18082) — [`pydantic/pydantic-ai#18082`](https://github.com/pydantic/pydantic-ai/pull/18082) — [@macroscopeapp[bot]](https://github.com/macroscopeapp[bot]) 9d<br>&nbsp;&nbsp;_> <!-- MURMUR_IGNORE --> #### Approvability **Verdict:** Approved at `8967a29` Macroscope's review fo…_ <!--ack:fp=3koh6-->
 
 #### Recent activity (9)
 
-- 💬 Commented on PR [#7324 docs(catalog): add apache-airflow to the integrations catalog](https://github.com/strands-agents/harness-sdk/pull/7324#issuecomment-8002467559) in [`strands-agents/harness-sdk`](https://github.com/strands-agents/harness-sdk) _(4h)_
-- 💬 Commented on PR [#2796 docs(integrations): add Apache Airflow plugin page](https://github.com/google/adk-docs/pull/2796#issuecomment-7793378737) in [`google/adk-docs`](https://github.com/google/adk-docs) _(6d)_
-- 📤 Opened PR #2796 in [`google/adk-docs`](https://github.com/google/adk-docs) _(6d)_
-- 📤 Opened PR #7324 in [`strands-agents/harness-sdk`](https://github.com/strands-agents/harness-sdk) _(6d)_
-- 💬 Commented on PR [#79006 Document durable execution options in the frameworks index](https://github.com/apache/airflow/pull/79006#issuecomment-7718851383) in [`apache/airflow`](https://github.com/apache/airflow) _(8d)_
+- 💬 Commented on PR [#7324 docs(catalog): add apache-airflow to the integrations catalog](https://github.com/strands-agents/harness-sdk/pull/7324#issuecomment-8002467559) in [`strands-agents/harness-sdk`](https://github.com/strands-agents/harness-sdk) _(11h)_
+- 💬 Commented on PR [#2796 docs(integrations): add Apache Airflow plugin page](https://github.com/google/adk-docs/pull/2796#issuecomment-7793378737) in [`google/adk-docs`](https://github.com/google/adk-docs) _(7d)_
+- 📤 Opened PR #2796 in [`google/adk-docs`](https://github.com/google/adk-docs) _(7d)_
+- 📤 Opened PR #7324 in [`strands-agents/harness-sdk`](https://github.com/strands-agents/harness-sdk) _(7d)_
+- 💬 Commented on PR [#79006 Document durable execution options in the frameworks index](https://github.com/apache/airflow/pull/79006#issuecomment-7718851383) in [`apache/airflow`](https://github.com/apache/airflow) _(9d)_
 
 ---
 _[View open PRs on GitHub](https://github.com/issues?q=type%3Apr+author%3Ahighlyavailable+is%3Aopen) · [Review requests](https://github.com/issues?q=type%3Apr+review-requested%3Ahighlyavailable+is%3Aopen) · [Customize this dashboard](https://github.com/highlyavailable/github-readme-actions/blob/main/docs/customization.md)_
@@ -113,11 +111,11 @@ Standalone `merged_prs` block — every accepted PR in the window (`merged_windo
 Standalone `activity_feed` block — a longer slice of the public-events timeline than the compact preview in the dashboard above.
 
 <!--readme-actions:activity_feed:start-->
-- 💬 Commented on PR [#7324 docs(catalog): add apache-airflow to the integrations catalog](https://github.com/strands-agents/harness-sdk/pull/7324#issuecomment-8002467559) in [`strands-agents/harness-sdk`](https://github.com/strands-agents/harness-sdk) _(4h)_
-- 💬 Commented on PR [#2796 docs(integrations): add Apache Airflow plugin page](https://github.com/google/adk-docs/pull/2796#issuecomment-7793378737) in [`google/adk-docs`](https://github.com/google/adk-docs) _(6d)_
-- 📤 Opened PR #2796 in [`google/adk-docs`](https://github.com/google/adk-docs) _(6d)_
-- 📤 Opened PR #7324 in [`strands-agents/harness-sdk`](https://github.com/strands-agents/harness-sdk) _(6d)_
-- 💬 Commented on PR [#79006 Document durable execution options in the frameworks index](https://github.com/apache/airflow/pull/79006#issuecomment-7718851383) in [`apache/airflow`](https://github.com/apache/airflow) _(8d)_
+- 💬 Commented on PR [#7324 docs(catalog): add apache-airflow to the integrations catalog](https://github.com/strands-agents/harness-sdk/pull/7324#issuecomment-8002467559) in [`strands-agents/harness-sdk`](https://github.com/strands-agents/harness-sdk) _(11h)_
+- 💬 Commented on PR [#2796 docs(integrations): add Apache Airflow plugin page](https://github.com/google/adk-docs/pull/2796#issuecomment-7793378737) in [`google/adk-docs`](https://github.com/google/adk-docs) _(7d)_
+- 📤 Opened PR #2796 in [`google/adk-docs`](https://github.com/google/adk-docs) _(7d)_
+- 📤 Opened PR #7324 in [`strands-agents/harness-sdk`](https://github.com/strands-agents/harness-sdk) _(7d)_
+- 💬 Commented on PR [#79006 Document durable execution options in the frameworks index](https://github.com/apache/airflow/pull/79006#issuecomment-7718851383) in [`apache/airflow`](https://github.com/apache/airflow) _(9d)_
 - 📤 Opened PR #18082 in [`pydantic/pydantic-ai`](https://github.com/pydantic/pydantic-ai) _(9d)_
 - 📤 Opened PR #79006 in [`apache/airflow`](https://github.com/apache/airflow) _(9d)_
 - 💬 Commented on issue [#2325 Inference cold start: measured breakdown and proposed optimizations](https://github.com/kaito-project/kaito/issues/2325#issuecomment-7268150254) in [`kaito-project/kaito`](https://github.com/kaito-project/kaito) _(3w)_
