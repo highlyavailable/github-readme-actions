@@ -29,15 +29,13 @@ This README dogfoods the action. The block below is a single `standup` section �
 
 <!--readme-actions:standup:start-->
 > ### Standup · [`highlyavailable`](https://github.com/highlyavailable)
-> _Updated 2026-12-25 04:24 UTC_
+> _Updated 2026-12-25 12:58 UTC_
 >
-> **Last 30 days** 4 opened (=) · 2 merged (=) · 0 reviewed (=) · velocity `▁▁▃▁▅▃▁▃▁▁█▁` 0.8/wk
+> **Last 30 days** 4 opened (=) · 2 merged (=) · 0 reviewed (=) · velocity `▁▁▃▁▅▃▃▁▁▁█▁` 0.8/wk
 >
 > **Inbox** 🟢 2 ready · 🔴 0 failing · 🟠 1 stale · 🟡 2 awaiting reply · 🔵 0 review requests
 >
 > **Aging** 🟢 0 0–3d · 🟡 0 3–7d · 🟠 4 1–2w · 🔴 5 2w+
->
-> _Since last update (5h ago): -1 merged, -1 failing._
 
 #### Needs attention (3)
 
@@ -49,9 +47,9 @@ This README dogfoods the action. The block below is a single `standup` section �
 
 | PR | Ref | State | Comments | Updated |
 | --- | --- | --- | --- | --- |
-| [feat: persist the vLLM compile cache on the node](https://github.com/kaito-project/kaito/pull/2526) | [`kaito-project/kaito#2526`](https://github.com/kaito-project/kaito/pull/2526) | 🟡 open | 1 | 40m |
-| [opensearch: support the create action in the output](https://github.com/redpanda-data/connect/pull/4598) | [`redpanda-data/connect#4598`](https://github.com/redpanda-data/connect/pull/4598) | 🟡 open | 3 | 40m |
-| [gcp: migrate Pub/Sub input and output to the pubsub/v2 SDK](https://github.com/redpanda-data/connect/pull/4432) | [`redpanda-data/connect#4432`](https://github.com/redpanda-data/connect/pull/4432) | 🟡 open | 8 | 40m |
+| [feat: persist the vLLM compile cache on the node](https://github.com/kaito-project/kaito/pull/2526) | [`kaito-project/kaito#2526`](https://github.com/kaito-project/kaito/pull/2526) | 🟡 open | 1 | 9h |
+| [opensearch: support the create action in the output](https://github.com/redpanda-data/connect/pull/4598) | [`redpanda-data/connect#4598`](https://github.com/redpanda-data/connect/pull/4598) | 🟡 open | 3 | 9h |
+| [gcp: migrate Pub/Sub input and output to the pubsub/v2 SDK](https://github.com/redpanda-data/connect/pull/4432) | [`redpanda-data/connect#4432`](https://github.com/redpanda-data/connect/pull/4432) | 🟡 open | 8 | 9h |
 | [docs(integrations): add Apache Airflow plugin page](https://github.com/google/adk-docs/pull/2796) | [`google/adk-docs#2796`](https://github.com/google/adk-docs/pull/2796) | 🟡 open | 5 | 8d |
 | [Update the Apache Airflow durable execution page for `apache-airflow-providers-common-ai` 1.3.0](https://github.com/pydantic/pydantic-ai/pull/18082) | [`pydantic/pydantic-ai#18082`](https://github.com/pydantic/pydantic-ai/pull/18082) | 🟡 open | 1 | 10d |
 
@@ -72,9 +70,9 @@ This README dogfoods the action. The block below is a single `standup` section �
 
 #### Recent activity (13)
 
-- 💬 Commented on PR [#2526 feat: persist the vLLM compile cache on the node](https://github.com/kaito-project/kaito/pull/2526#issuecomment-8055001479) in [`kaito-project/kaito`](https://github.com/kaito-project/kaito) _(40m)_
-- 💬 Commented on PR [#4598 opensearch: support the create action in the output](https://github.com/redpanda-data/connect/pull/4598#issuecomment-8055000890) in [`redpanda-data/connect`](https://github.com/redpanda-data/connect) _(40m)_
-- 💬 Commented on PR [#4432 gcp: migrate Pub/Sub input and output to the pubsub/v2 SDK](https://github.com/redpanda-data/connect/pull/4432#issuecomment-8055000242) in [`redpanda-data/connect`](https://github.com/redpanda-data/connect) _(40m)_
+- 💬 Commented on PR [#2526 feat: persist the vLLM compile cache on the node](https://github.com/kaito-project/kaito/pull/2526#issuecomment-8055001479) in [`kaito-project/kaito`](https://github.com/kaito-project/kaito) _(9h)_
+- 💬 Commented on PR [#4598 opensearch: support the create action in the output](https://github.com/redpanda-data/connect/pull/4598#issuecomment-8055000890) in [`redpanda-data/connect`](https://github.com/redpanda-data/connect) _(9h)_
+- 💬 Commented on PR [#4432 gcp: migrate Pub/Sub input and output to the pubsub/v2 SDK](https://github.com/redpanda-data/connect/pull/4432#issuecomment-8055000242) in [`redpanda-data/connect`](https://github.com/redpanda-data/connect) _(9h)_
 - 💬 Commented on PR [#7324 docs(catalog): add apache-airflow to the integrations catalog](https://github.com/strands-agents/harness-sdk/pull/7324#issuecomment-8002467559) in [`strands-agents/harness-sdk`](https://github.com/strands-agents/harness-sdk) _(1d)_
 - 💬 Commented on PR [#2796 docs(integrations): add Apache Airflow plugin page](https://github.com/google/adk-docs/pull/2796#issuecomment-7793378737) in [`google/adk-docs`](https://github.com/google/adk-docs) _(8d)_
 
@@ -111,9 +109,9 @@ Standalone `merged_prs` block — every accepted PR in the window (`merged_windo
 Standalone `activity_feed` block — a longer slice of the public-events timeline than the compact preview in the dashboard above.
 
 <!--readme-actions:activity_feed:start-->
-- 💬 Commented on PR [#2526 feat: persist the vLLM compile cache on the node](https://github.com/kaito-project/kaito/pull/2526#issuecomment-8055001479) in [`kaito-project/kaito`](https://github.com/kaito-project/kaito) _(40m)_
-- 💬 Commented on PR [#4598 opensearch: support the create action in the output](https://github.com/redpanda-data/connect/pull/4598#issuecomment-8055000890) in [`redpanda-data/connect`](https://github.com/redpanda-data/connect) _(40m)_
-- 💬 Commented on PR [#4432 gcp: migrate Pub/Sub input and output to the pubsub/v2 SDK](https://github.com/redpanda-data/connect/pull/4432#issuecomment-8055000242) in [`redpanda-data/connect`](https://github.com/redpanda-data/connect) _(40m)_
+- 💬 Commented on PR [#2526 feat: persist the vLLM compile cache on the node](https://github.com/kaito-project/kaito/pull/2526#issuecomment-8055001479) in [`kaito-project/kaito`](https://github.com/kaito-project/kaito) _(9h)_
+- 💬 Commented on PR [#4598 opensearch: support the create action in the output](https://github.com/redpanda-data/connect/pull/4598#issuecomment-8055000890) in [`redpanda-data/connect`](https://github.com/redpanda-data/connect) _(9h)_
+- 💬 Commented on PR [#4432 gcp: migrate Pub/Sub input and output to the pubsub/v2 SDK](https://github.com/redpanda-data/connect/pull/4432#issuecomment-8055000242) in [`redpanda-data/connect`](https://github.com/redpanda-data/connect) _(9h)_
 - 💬 Commented on PR [#7324 docs(catalog): add apache-airflow to the integrations catalog](https://github.com/strands-agents/harness-sdk/pull/7324#issuecomment-8002467559) in [`strands-agents/harness-sdk`](https://github.com/strands-agents/harness-sdk) _(1d)_
 - 💬 Commented on PR [#2796 docs(integrations): add Apache Airflow plugin page](https://github.com/google/adk-docs/pull/2796#issuecomment-7793378737) in [`google/adk-docs`](https://github.com/google/adk-docs) _(8d)_
 - 📤 Opened PR #2796 in [`google/adk-docs`](https://github.com/google/adk-docs) _(8d)_
