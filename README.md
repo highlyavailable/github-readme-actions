@@ -29,7 +29,7 @@ This README dogfoods the action. The block below is a single `standup` section �
 
 <!--readme-actions:standup:start-->
 > ### Standup · [`highlyavailable`](https://github.com/highlyavailable)
-> _Updated 2026-12-26 12:20 UTC_
+> _Updated 2026-12-26 21:19 UTC_
 >
 > **Last 30 days** 4 opened (=) · 2 merged (=) · 0 reviewed (=) · velocity `▁▁▃▅▁▃▃▁▁▁█▁` 0.8/wk
 >
@@ -41,7 +41,7 @@ This README dogfoods the action. The block below is a single `standup` section �
 
 - [ ] 🟢 ready to merge — [gcp: migrate Pub/Sub input and output to the pubsub/v2 SDK](https://github.com/redpanda-data/connect/pull/4432) — [`redpanda-data/connect#4432`](https://github.com/redpanda-data/connect/pull/4432) <!--ack:fp=2i8n6e-->
 - [ ] 🟢 ready to merge — [Update the Apache Airflow durable execution page for `apache-airflow-providers-common-ai` 1.3.0](https://github.com/pydantic/pydantic-ai/pull/18082) — [`pydantic/pydantic-ai#18082`](https://github.com/pydantic/pydantic-ai/pull/18082) <!--ack:fp=quo179-->
-- [ ] 🟠 stale 6w — [[Feat][Helm] Add a router-level Grafana dashboard](https://github.com/vllm-project/production-stack/pull/1186) — [`vllm-project/production-stack#1186`](https://github.com/vllm-project/production-stack/pull/1186) <!--ack:fp=ne65g9-->
+- [ ] 🟠 stale 7w — [[Feat][Helm] Add a router-level Grafana dashboard](https://github.com/vllm-project/production-stack/pull/1186) — [`vllm-project/production-stack#1186`](https://github.com/vllm-project/production-stack/pull/1186) <!--ack:fp=ne65g9-->
 
 #### Open pull requests (6)
 
@@ -73,7 +73,7 @@ This README dogfoods the action. The block below is a single `standup` section �
 - 💬 Commented on PR [#2526 feat: persist the vLLM compile cache on the node](https://github.com/kaito-project/kaito/pull/2526#issuecomment-8055001479) in [`kaito-project/kaito`](https://github.com/kaito-project/kaito) _(1d)_
 - 💬 Commented on PR [#4598 opensearch: support the create action in the output](https://github.com/redpanda-data/connect/pull/4598#issuecomment-8055000890) in [`redpanda-data/connect`](https://github.com/redpanda-data/connect) _(1d)_
 - 💬 Commented on PR [#4432 gcp: migrate Pub/Sub input and output to the pubsub/v2 SDK](https://github.com/redpanda-data/connect/pull/4432#issuecomment-8055000242) in [`redpanda-data/connect`](https://github.com/redpanda-data/connect) _(1d)_
-- 💬 Commented on PR [#7324 docs(catalog): add apache-airflow to the integrations catalog](https://github.com/strands-agents/harness-sdk/pull/7324#issuecomment-8002467559) in [`strands-agents/harness-sdk`](https://github.com/strands-agents/harness-sdk) _(2d)_
+- 💬 Commented on PR [#7324 docs(catalog): add apache-airflow to the integrations catalog](https://github.com/strands-agents/harness-sdk/pull/7324#issuecomment-8002467559) in [`strands-agents/harness-sdk`](https://github.com/strands-agents/harness-sdk) _(3d)_
 - 💬 Commented on PR [#2796 docs(integrations): add Apache Airflow plugin page](https://github.com/google/adk-docs/pull/2796#issuecomment-7793378737) in [`google/adk-docs`](https://github.com/google/adk-docs) _(9d)_
 
 ---
@@ -112,7 +112,7 @@ Standalone `activity_feed` block — a longer slice of the public-events timelin
 - 💬 Commented on PR [#2526 feat: persist the vLLM compile cache on the node](https://github.com/kaito-project/kaito/pull/2526#issuecomment-8055001479) in [`kaito-project/kaito`](https://github.com/kaito-project/kaito) _(1d)_
 - 💬 Commented on PR [#4598 opensearch: support the create action in the output](https://github.com/redpanda-data/connect/pull/4598#issuecomment-8055000890) in [`redpanda-data/connect`](https://github.com/redpanda-data/connect) _(1d)_
 - 💬 Commented on PR [#4432 gcp: migrate Pub/Sub input and output to the pubsub/v2 SDK](https://github.com/redpanda-data/connect/pull/4432#issuecomment-8055000242) in [`redpanda-data/connect`](https://github.com/redpanda-data/connect) _(1d)_
-- 💬 Commented on PR [#7324 docs(catalog): add apache-airflow to the integrations catalog](https://github.com/strands-agents/harness-sdk/pull/7324#issuecomment-8002467559) in [`strands-agents/harness-sdk`](https://github.com/strands-agents/harness-sdk) _(2d)_
+- 💬 Commented on PR [#7324 docs(catalog): add apache-airflow to the integrations catalog](https://github.com/strands-agents/harness-sdk/pull/7324#issuecomment-8002467559) in [`strands-agents/harness-sdk`](https://github.com/strands-agents/harness-sdk) _(3d)_
 - 💬 Commented on PR [#2796 docs(integrations): add Apache Airflow plugin page](https://github.com/google/adk-docs/pull/2796#issuecomment-7793378737) in [`google/adk-docs`](https://github.com/google/adk-docs) _(9d)_
 - 📤 Opened PR #2796 in [`google/adk-docs`](https://github.com/google/adk-docs) _(9d)_
 - 📤 Opened PR #7324 in [`strands-agents/harness-sdk`](https://github.com/strands-agents/harness-sdk) _(9d)_
