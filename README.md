@@ -29,9 +29,9 @@ This README dogfoods the action. The block below is a single `standup` section �
 
 <!--readme-actions:standup:start-->
 > ### Standup · [`highlyavailable`](https://github.com/highlyavailable)
-> _Updated 2026-12-29 23:00 UTC_
+> _Updated 2026-12-30 04:44 UTC_
 >
-> **Last 30 days** 5 opened (↑1) · 2 merged (=) · 0 reviewed (=) · velocity `▁▅▁█▁▅▅▁▁██▅` 0.8/wk
+> **Last 30 days** 5 opened (↑1) · 2 merged (=) · 0 reviewed (=) · velocity `▁▅▁█▅▁▅▁▁██▅` 0.8/wk
 >
 > **Inbox** 🟢 2 ready · 🔴 0 failing · 🟠 2 stale · 🟡 2 awaiting reply · 🔵 0 review requests
 >
@@ -48,10 +48,10 @@ This README dogfoods the action. The block below is a single `standup` section �
 | PR | Ref | State | Comments | Updated |
 | --- | --- | --- | --- | --- |
 | [[SPARK-63318][PYTHON] Respect useLargeVarTypes in the Arrow C stream schema](https://github.com/apache/spark/pull/61885) | [`apache/spark#61885`](https://github.com/apache/spark/pull/61885) | 🟡 open | 0 | 2d |
-| [feat: persist the vLLM compile cache on the node](https://github.com/kaito-project/kaito/pull/2526) | [`kaito-project/kaito#2526`](https://github.com/kaito-project/kaito/pull/2526) | 🟡 open | 1 | 4d |
-| [opensearch: support the create action in the output](https://github.com/redpanda-data/connect/pull/4598) | [`redpanda-data/connect#4598`](https://github.com/redpanda-data/connect/pull/4598) | 🟡 open | 3 | 4d |
-| [gcp: migrate Pub/Sub input and output to the pubsub/v2 SDK](https://github.com/redpanda-data/connect/pull/4432) | [`redpanda-data/connect#4432`](https://github.com/redpanda-data/connect/pull/4432) | 🟡 open | 8 | 4d |
-| [docs(integrations): add Apache Airflow plugin page](https://github.com/google/adk-docs/pull/2796) | [`google/adk-docs#2796`](https://github.com/google/adk-docs/pull/2796) | 🟡 open | 5 | 12d |
+| [feat: persist the vLLM compile cache on the node](https://github.com/kaito-project/kaito/pull/2526) | [`kaito-project/kaito#2526`](https://github.com/kaito-project/kaito/pull/2526) | 🟡 open | 1 | 5d |
+| [opensearch: support the create action in the output](https://github.com/redpanda-data/connect/pull/4598) | [`redpanda-data/connect#4598`](https://github.com/redpanda-data/connect/pull/4598) | 🟡 open | 3 | 5d |
+| [gcp: migrate Pub/Sub input and output to the pubsub/v2 SDK](https://github.com/redpanda-data/connect/pull/4432) | [`redpanda-data/connect#4432`](https://github.com/redpanda-data/connect/pull/4432) | 🟡 open | 8 | 5d |
+| [docs(integrations): add Apache Airflow plugin page](https://github.com/google/adk-docs/pull/2796) | [`google/adk-docs#2796`](https://github.com/google/adk-docs/pull/2796) | 🟡 open | 5 | 13d |
 
 #### Recently merged (5)
 
@@ -65,15 +65,15 @@ This README dogfoods the action. The block below is a single `standup` section �
 
 #### Awaiting your reply (2)
 
-- [ ] [docs(integrations): add Apache Airflow plugin page](https://github.com/google/adk-docs/pull/2796) — [`google/adk-docs#2796`](https://github.com/google/adk-docs/pull/2796) — [@kaxil](https://github.com/kaxil) 12d<br>&nbsp;&nbsp;_> > @joefernandez I signed the Google CLA after opening this, so the check just needs a rerun. Kaxil…_ <!--ack:fp=12wimqj-->
+- [ ] [docs(integrations): add Apache Airflow plugin page](https://github.com/google/adk-docs/pull/2796) — [`google/adk-docs#2796`](https://github.com/google/adk-docs/pull/2796) — [@kaxil](https://github.com/kaxil) 13d<br>&nbsp;&nbsp;_> > @joefernandez I signed the Google CLA after opening this, so the check just needs a rerun. Kaxil…_ <!--ack:fp=12wimqj-->
 - [ ] [Update the Apache Airflow durable execution page for `apache-airflow-providers-common-ai` 1.3.0](https://github.com/pydantic/pydantic-ai/pull/18082) — [`pydantic/pydantic-ai#18082`](https://github.com/pydantic/pydantic-ai/pull/18082) — [@macroscopeapp[bot]](https://github.com/macroscopeapp[bot]) 2w<br>&nbsp;&nbsp;_> <!-- MURMUR_IGNORE --> #### Approvability **Verdict:** Approved at `8967a29` Macroscope's review fo…_ <!--ack:fp=3koh6-->
 
 #### Recent activity (14)
 
 - 📤 Opened PR #61885 in [`apache/spark`](https://github.com/apache/spark) _(2d)_
-- 💬 Commented on PR [#2526 feat: persist the vLLM compile cache on the node](https://github.com/kaito-project/kaito/pull/2526#issuecomment-8055001479) in [`kaito-project/kaito`](https://github.com/kaito-project/kaito) _(4d)_
-- 💬 Commented on PR [#4598 opensearch: support the create action in the output](https://github.com/redpanda-data/connect/pull/4598#issuecomment-8055000890) in [`redpanda-data/connect`](https://github.com/redpanda-data/connect) _(4d)_
-- 💬 Commented on PR [#4432 gcp: migrate Pub/Sub input and output to the pubsub/v2 SDK](https://github.com/redpanda-data/connect/pull/4432#issuecomment-8055000242) in [`redpanda-data/connect`](https://github.com/redpanda-data/connect) _(4d)_
+- 💬 Commented on PR [#2526 feat: persist the vLLM compile cache on the node](https://github.com/kaito-project/kaito/pull/2526#issuecomment-8055001479) in [`kaito-project/kaito`](https://github.com/kaito-project/kaito) _(5d)_
+- 💬 Commented on PR [#4598 opensearch: support the create action in the output](https://github.com/redpanda-data/connect/pull/4598#issuecomment-8055000890) in [`redpanda-data/connect`](https://github.com/redpanda-data/connect) _(5d)_
+- 💬 Commented on PR [#4432 gcp: migrate Pub/Sub input and output to the pubsub/v2 SDK](https://github.com/redpanda-data/connect/pull/4432#issuecomment-8055000242) in [`redpanda-data/connect`](https://github.com/redpanda-data/connect) _(5d)_
 - 💬 Commented on PR [#7324 docs(catalog): add apache-airflow to the integrations catalog](https://github.com/strands-agents/harness-sdk/pull/7324#issuecomment-8002467559) in [`strands-agents/harness-sdk`](https://github.com/strands-agents/harness-sdk) _(6d)_
 
 ---
@@ -110,13 +110,13 @@ Standalone `activity_feed` block — a longer slice of the public-events timelin
 
 <!--readme-actions:activity_feed:start-->
 - 📤 Opened PR #61885 in [`apache/spark`](https://github.com/apache/spark) _(2d)_
-- 💬 Commented on PR [#2526 feat: persist the vLLM compile cache on the node](https://github.com/kaito-project/kaito/pull/2526#issuecomment-8055001479) in [`kaito-project/kaito`](https://github.com/kaito-project/kaito) _(4d)_
-- 💬 Commented on PR [#4598 opensearch: support the create action in the output](https://github.com/redpanda-data/connect/pull/4598#issuecomment-8055000890) in [`redpanda-data/connect`](https://github.com/redpanda-data/connect) _(4d)_
-- 💬 Commented on PR [#4432 gcp: migrate Pub/Sub input and output to the pubsub/v2 SDK](https://github.com/redpanda-data/connect/pull/4432#issuecomment-8055000242) in [`redpanda-data/connect`](https://github.com/redpanda-data/connect) _(4d)_
+- 💬 Commented on PR [#2526 feat: persist the vLLM compile cache on the node](https://github.com/kaito-project/kaito/pull/2526#issuecomment-8055001479) in [`kaito-project/kaito`](https://github.com/kaito-project/kaito) _(5d)_
+- 💬 Commented on PR [#4598 opensearch: support the create action in the output](https://github.com/redpanda-data/connect/pull/4598#issuecomment-8055000890) in [`redpanda-data/connect`](https://github.com/redpanda-data/connect) _(5d)_
+- 💬 Commented on PR [#4432 gcp: migrate Pub/Sub input and output to the pubsub/v2 SDK](https://github.com/redpanda-data/connect/pull/4432#issuecomment-8055000242) in [`redpanda-data/connect`](https://github.com/redpanda-data/connect) _(5d)_
 - 💬 Commented on PR [#7324 docs(catalog): add apache-airflow to the integrations catalog](https://github.com/strands-agents/harness-sdk/pull/7324#issuecomment-8002467559) in [`strands-agents/harness-sdk`](https://github.com/strands-agents/harness-sdk) _(6d)_
-- 💬 Commented on PR [#2796 docs(integrations): add Apache Airflow plugin page](https://github.com/google/adk-docs/pull/2796#issuecomment-7793378737) in [`google/adk-docs`](https://github.com/google/adk-docs) _(12d)_
-- 📤 Opened PR #2796 in [`google/adk-docs`](https://github.com/google/adk-docs) _(12d)_
-- 📤 Opened PR #7324 in [`strands-agents/harness-sdk`](https://github.com/strands-agents/harness-sdk) _(12d)_
+- 💬 Commented on PR [#2796 docs(integrations): add Apache Airflow plugin page](https://github.com/google/adk-docs/pull/2796#issuecomment-7793378737) in [`google/adk-docs`](https://github.com/google/adk-docs) _(13d)_
+- 📤 Opened PR #2796 in [`google/adk-docs`](https://github.com/google/adk-docs) _(13d)_
+- 📤 Opened PR #7324 in [`strands-agents/harness-sdk`](https://github.com/strands-agents/harness-sdk) _(13d)_
 - 💬 Commented on PR [#79006 Document durable execution options in the frameworks index](https://github.com/apache/airflow/pull/79006#issuecomment-7718851383) in [`apache/airflow`](https://github.com/apache/airflow) _(2w)_
 - 📤 Opened PR #18082 in [`pydantic/pydantic-ai`](https://github.com/pydantic/pydantic-ai) _(2w)_
 - 📤 Opened PR #79006 in [`apache/airflow`](https://github.com/apache/airflow) _(2w)_
