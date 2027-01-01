@@ -29,9 +29,9 @@ This README dogfoods the action. The block below is a single `standup` section �
 
 <!--readme-actions:standup:start-->
 > ### Standup · [`highlyavailable`](https://github.com/highlyavailable)
-> _Updated 2027-01-01 05:07 UTC_
+> _Updated 2027-01-01 14:25 UTC_
 >
-> **Last 30 days** 5 opened (↑3) · 2 merged (=) · 0 reviewed (=) · velocity `▁▃▁▅▃▁▃▁▁█▁▃` 0.8/wk
+> **Last 30 days** 5 opened (↑3) · 2 merged (=) · 0 reviewed (=) · velocity `▁▃▁▅▃▃▁▁▁█▁▃` 0.8/wk
 >
 > **Inbox** 🟢 2 ready · 🔴 0 failing · 🟠 3 stale · 🟡 2 awaiting reply · 🔵 0 review requests
 >
@@ -47,7 +47,7 @@ This README dogfoods the action. The block below is a single `standup` section �
 
 | PR | Ref | State | Comments | Updated |
 | --- | --- | --- | --- | --- |
-| [[SPARK-63318][PYTHON] Respect useLargeVarTypes in the Arrow C stream schema](https://github.com/apache/spark/pull/61885) | [`apache/spark#61885`](https://github.com/apache/spark/pull/61885) | 🟡 open | 0 | 4d |
+| [[SPARK-63318][PYTHON] Respect useLargeVarTypes in the Arrow C stream schema](https://github.com/apache/spark/pull/61885) | [`apache/spark#61885`](https://github.com/apache/spark/pull/61885) | 🟡 open | 0 | 5d |
 | [feat: persist the vLLM compile cache on the node](https://github.com/kaito-project/kaito/pull/2526) | [`kaito-project/kaito#2526`](https://github.com/kaito-project/kaito/pull/2526) | 🟡 open | 1 | 7d |
 | [opensearch: support the create action in the output](https://github.com/redpanda-data/connect/pull/4598) | [`redpanda-data/connect#4598`](https://github.com/redpanda-data/connect/pull/4598) | 🟡 open | 3 | 7d |
 | [gcp: migrate Pub/Sub input and output to the pubsub/v2 SDK](https://github.com/redpanda-data/connect/pull/4432) | [`redpanda-data/connect#4432`](https://github.com/redpanda-data/connect/pull/4432) | 🟡 open | 8 | 7d |
